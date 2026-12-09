@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Español</b> · <a href="README.en.md">English</a><br><br>
-  <a href="https://cafecito.app/matcarfer">☕ Cafecito</a> · <a href="https://www.matecito.co/matcarfer">🧉 Matecito</a> · <a href="https://link.mercadopago.com.ar/matcarfer">💙 Mercado Pago</a> · <a href="https://ko-fi.com/matcarfer">☕ Ko-fi</a> · <a href="https://www.patreon.com/matcarfer">❤ Patreon</a> · <a href="https://github.com/sponsors/matcarfer">💖 GitHub Sponsors</a>
+  <a href="https://cafecito.app/matcarfer">☕ Cafecito</a> · <a href="https://link.mercadopago.com.ar/matcarfer">💙 Mercado Pago</a> · <a href="https://ko-fi.com/matcarfer">☕ Ko-fi</a> · <a href="https://www.patreon.com/matcarfer">❤ Patreon</a> · <a href="https://github.com/sponsors/matcarfer">💖 GitHub Sponsors</a>
 </p>
 
 ## 📱 Android
@@ -29,7 +29,7 @@
 <tr><td colspan="2"><b>Utilidades para Windows gratis</b></td></tr>
 <tr><td><img src="docs/icons/actualizar-impresoras-de-red.png" width="28" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/actualizar-impresoras-de-red">Actualizar Impresoras de RED</a></b></td><td>Reinstalá desde cero las impresoras de red de una PC, con el driver que ya tiene. Código abierto.</td></tr>
 <tr><td><img src="docs/icons/BTDongleLab.png" width="28" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/BTDongleLab-Windows">BTDongleLab</a></b></td><td>Analizá tu dongle o placa Bluetooth: qué trae, para qué sirve y si promete de más.</td></tr>
-<tr><td><img src="docs/icons/CopiaTags.png" width="28" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/CopiaTags">CopiaTags</a></b></td><td>Copiá los metadatos, la portada y la letra de una canción a su pista instrumental o vocal.</td></tr>
+<tr><td><img src="docs/icons/CopiaTags.png" width="28" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/CopiaTags">CopiaTags</a></b></td><td>Copiá los metadatos, la portada y la letra de una canción a su pista instrumental o vocal. Código abierto.</td></tr>
 <tr><td><img src="docs/icons/InstantFTP.png" width="28" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/InstantFTP">InstantFTP</a></b></td><td>Servidor FTP portable, súper rápido y liviano (56 KB), sin interfaz gráfica: doble clic y comparte su carpeta. Código abierto.</td></tr>
 </table>
 
