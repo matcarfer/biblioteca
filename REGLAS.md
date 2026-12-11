@@ -11,7 +11,7 @@ Valen para todos los repos de matcarfer. La misma copia está en `biblioteca` (a
 5. Todas las apps son de código cerrado: código en un repo privado `<App>-source`; el público `<App>` solo tiene README, licencia, privacidad, fotos y la descarga en Releases. Excepciones: `aic8800-wifi6-linux`, `actualizar-impresoras-de-red`, `CopiaTags`, `InstantFTP`, `sega-rally-revo-pc-stutter-fix` (GPL-3.0) y `tl-wr1043nd-v1-openwrt-mod` (GPL-2.0) son código abierto por decisión del autor, con todo el código en el repo público (sin repo `-source`).
 6. Mismo modelo de licencia y mismos links de colaboración en el repo y dentro de la app, siempre en este orden: Cafecito (https://cafecito.app/matcarfer), Mercado Pago (https://link.mercadopago.com.ar/matcarfer), Ko-fi (https://ko-fi.com/matcarfer), Patreon (https://www.patreon.com/matcarfer), GitHub Sponsors (https://github.com/sponsors/matcarfer). En `.github/FUNDING.yml` el mismo orden (`github: matcarfer` y `ko_fi: matcarfer` son claves propias; el resto va en `custom`).
 7. En Releases queda SOLO la última versión. Las anteriores se borran.
-8. Nombre público: Matías Ferrero, siempre junto a su GitHub matcarfer (https://github.com/matcarfer), en todo: repos, licencias, créditos y dentro de las apps. Sin otros datos personales. Única excepción: el email de contacto, solo en el repo de la demo de cada app paga.
+8. Nombre público: Matías Ferrero, siempre junto a su GitHub matcarfer (https://github.com/matcarfer), en todo: repos, licencias, créditos y dentro de las apps. Sin otros datos personales. El email no se publica en ningún repo: el contacto es el LinkedIn (perfil y demos de apps pagas).
 9. Las llaves de firma no se publican nunca.
 10. Compatibilidad como rango: "Compatible con Android X a Y". Y es la última versión probada de verdad. Nunca "X+".
 11. Todo repo público lleva topics.
@@ -23,7 +23,7 @@ Valen para todos los repos de matcarfer. La misma copia está en `biblioteca` (a
 
 1. Inglés primero: `README.md` en inglés, `README.es.md` en español. Todo cambio va en los dos. Las filas en español enlazan al `README.es.md` de cada repo.
 2. Una tabla por categoría: Android, Windows, Linux, Routers. Nada de gaming: va en `biblioteca-gaming`. Dentro de cada una, pagas (con demo gratis) primero y gratis después. Una sección sin apps no se muestra.
-3. El email de contacto no va en la biblioteca.
+3. El contacto no va en la biblioteca.
 4. Dentro de cada sección, orden alfabético. A la izquierda del nombre va el ícono de la app.
 5. Columnas: Nombre (con link) y Descripción, de un renglón corto. Sin versión ni fecha; los detalles van en el repo.
 6. Solo links al repo de cada app, nunca a la descarga. La biblioteca no tiene releases.
