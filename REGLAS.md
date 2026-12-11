@@ -8,7 +8,7 @@ Valen para todos los repos de matcarfer. La misma copia está en `biblioteca` (a
 2. El link de descarga va al principio, grande y fácil de ver.
 3. Español por defecto (`README.md`) y un link a inglés (`README.en.md`).
 4. TODOS los repos llevan la licencia completa en español (`LICENSE`) y en inglés (`LICENSE.en`). En el README va resumida en una línea, con link.
-5. Todas las apps son de código cerrado: código en un repo privado `<App>-source`; el público `<App>` solo tiene README, licencia, privacidad, fotos y la descarga en Releases. Excepciones: `aic8800-wifi6-linux`, `actualizar-impresoras-de-red`, `CopiaTags` e `InstantFTP` son código abierto (GPL-3.0) por decisión del autor, con todo el código en el repo público (sin repo `-source`).
+5. Todas las apps son de código cerrado: código en un repo privado `<App>-source`; el público `<App>` solo tiene README, licencia, privacidad, fotos y la descarga en Releases. Excepciones: `aic8800-wifi6-linux`, `actualizar-impresoras-de-red`, `CopiaTags`, `InstantFTP`, `sega-rally-revo-pc-stutter-fix` (GPL-3.0) y `tl-wr1043nd-v1-openwrt-mod` (GPL-2.0) son código abierto por decisión del autor, con todo el código en el repo público (sin repo `-source`).
 6. Mismo modelo de licencia y mismos links de colaboración en el repo y dentro de la app, siempre en este orden: Cafecito (https://cafecito.app/matcarfer), Mercado Pago (https://link.mercadopago.com.ar/matcarfer), Ko-fi (https://ko-fi.com/matcarfer), Patreon (https://www.patreon.com/matcarfer), GitHub Sponsors (https://github.com/sponsors/matcarfer). En `.github/FUNDING.yml` el mismo orden (`github: matcarfer` y `ko_fi: matcarfer` son claves propias; el resto va en `custom`).
 7. En Releases queda SOLO la última versión. Las anteriores se borran.
 8. Nombre público: Matías Ferrero, siempre junto a su GitHub matcarfer (https://github.com/matcarfer), en todo: repos, licencias, créditos y dentro de las apps. Sin otros datos personales. Única excepción: el email de contacto, solo en el repo de la demo de cada app paga.
@@ -22,7 +22,7 @@ Valen para todos los repos de matcarfer. La misma copia está en `biblioteca` (a
 ## Biblioteca (`biblioteca`)
 
 1. Español primero: `README.md` en español, `README.en.md` en inglés. Todo cambio va en los dos.
-2. Una tabla por categoría: Android, Windows. Nada de gaming: va en `biblioteca-gaming`. Dentro de cada una, pagas (con demo gratis) primero y gratis después. Una sección sin apps no se muestra.
+2. Una tabla por categoría: Android, Windows, Linux, Routers. Nada de gaming: va en `biblioteca-gaming`. Dentro de cada una, pagas (con demo gratis) primero y gratis después. Una sección sin apps no se muestra.
 3. El email de contacto no va en la biblioteca.
 4. Dentro de cada sección, orden alfabético. A la izquierda del nombre va el ícono de la app.
 5. Columnas: Nombre (con link) y Descripción, de un renglón corto. Sin versión ni fecha; los detalles van en el repo.
@@ -31,7 +31,7 @@ Valen para todos los repos de matcarfer. La misma copia está en `biblioteca` (a
 
 ## Biblioteca gaming (`biblioteca-gaming`)
 
-1. Mismas reglas que `biblioteca`, solo para gaming. Secciones: Android, Trainers.
+1. Mismas reglas que `biblioteca`, solo para gaming. Secciones: Android, Trainers, Arreglos.
 2. Aclarar al pie que las donaciones no corresponden a LD Studio.
 
 ## Al publicar una app

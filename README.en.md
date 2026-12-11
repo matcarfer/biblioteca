@@ -41,6 +41,14 @@
 <tr><td><img src="docs/icons/aic8800-wifi6-linux.png" width="28" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/aic8800-wifi6-linux">aic8800-wifi6-linux</a></b></td><td>Get the Wi-Fi 6 + Bluetooth USB adapter that shows up as a USB drive working on Linux, with one command.</td></tr>
 </table>
 
+## 📡 Routers
+
+<table>
+<tr><th width="30%">Name</th><th width="70%">Description</th></tr>
+<tr><td colspan="2"><b>Free router firmware</b></td></tr>
+<tr><td><img src="docs/icons/tl-wr1043nd-v1.png" width="28" align="center" alt="">&nbsp; <b><a href="https://github.com/matcarfer/tl-wr1043nd-v1-openwrt-mod">TL-WR1043ND v1</a></b></td><td>Turn this TP-Link router into a Wi-Fi access point and switch with minimal OpenWrt. Open source.</td></tr>
+</table>
+
 ---
 
 <sub>
